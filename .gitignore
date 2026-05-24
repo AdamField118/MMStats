@@ -1,0 +1,29 @@
+# Generated plots
+*.png
+
+# Paper
+*.log
+*.aux
+*.out
+*.tex
+*.cls
+*.bst
+*.bib
+
+# Outputs
+*.rds
+*.json
+*.err
+*.out
+logs/
+
+# Python build artifacts
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.DS_Store
